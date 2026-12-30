@@ -1,4 +1,2799 @@
 {
-  "versi": 1,
-  "aturan": []
+  "versi": 2,
+  "aturan": [
+    {
+      "id": "K001",
+      "teks_metode": "SNI 8995: 2021",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling Air dan Air Limbah"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K002",
+      "teks_metode": "SM APHA 24th Ed, 2550 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Termometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K003",
+      "teks_metode": "SM APHA 24th Ed, 2510 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Konduktometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K004",
+      "teks_metode": "SM APHA 24th Ed, 2130 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Nefelometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K005",
+      "teks_metode": "SM APHA 24th Ed, 2540 C, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K006",
+      "teks_metode": "IKM.SKY-123 (Elektroda)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Konduktometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K007",
+      "teks_metode": "SM APHA 24th Ed, 2540 D, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K008",
+      "teks_metode": "SM APHA 24th Ed, 2120 C, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K009",
+      "teks_metode": "IKM.SKY-163 (Visual)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Organoleptik (Visual/Bau/Rasa)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K010",
+      "teks_metode": "IKM.SKY-117 (Secchi Disk)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K011",
+      "teks_metode": "SM APHA 24th Ed, 2520 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Konduktometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K012",
+      "teks_metode": "SM APHA 24th Ed, 4500-H+ B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Potensiometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K013",
+      "teks_metode": "SM APHA 24th Ed, 5210 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Inkubasi dan Pengukuran DO (BOD)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K014",
+      "teks_metode": "SM APHA 24th Ed, 5220 D, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K015",
+      "teks_metode": "SM APHA 24th Ed, 4500-O G, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Elektroda Membran (DO Meter)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K016",
+      "teks_metode": "SM APHA 24th Ed, 4500-P B.5, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Digesti Persulfat"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K017",
+      "teks_metode": "SM APHA 24th Ed, 4500-P E, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K018",
+      "teks_metode": "IKM.SKY-09 (Perhitungan)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Perhitungan"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K019",
+      "teks_metode": "SM APHA 24th Ed, 4500-Cl- B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Titrimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K020",
+      "teks_metode": "SM APHA 24th Ed, 4500-F- D, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K021",
+      "teks_metode": "SM APHA 24th Ed, 4500-SO42- E, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Turbidimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K022",
+      "teks_metode": "US EPA DPD Method 8021",
+      "konteks_parameter": "",
+      "teknik": [
+        "Kolorimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K023",
+      "teks_metode": "US EPA Methylene Blue Method 8131",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K024",
+      "teks_metode": "SM APHA 24th Ed, 2340 C, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Titrimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K025",
+      "teks_metode": "ASTM D7678-17",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektroskopi Inframerah (FTIR)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K026",
+      "teks_metode": "SM APHA 24th Ed, 5540 C, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K027",
+      "teks_metode": "SKALAR Method 167-CHI",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flow Injection Analysis (FIA)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K028",
+      "teks_metode": "IKM.SKY-101 (Spektrofotometri)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K029",
+      "teks_metode": "SKALAR Method I295-004",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flow Injection Analysis (FIA)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K030",
+      "teks_metode": "SKALAR Method 497-001",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flow Injection Analysis (FIA)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K031",
+      "teks_metode": "SKALAR Method 156-301w/r",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flow Injection Analysis (FIA)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K032",
+      "teks_metode": "IKM.SKY-160 (Flow Injection Analysis)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flow Injection Analysis (FIA)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K033",
+      "teks_metode": "SKALAR Method 461-032",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flow Injection Analysis (FIA)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K034",
+      "teks_metode": "SM APHA 24th Ed, 4500-NO2 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K035",
+      "teks_metode": "SM APHA 24th Ed, 4500-NH3 F, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K036",
+      "teks_metode": "SNI 06-6989.28: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "TOC Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K037",
+      "teks_metode": "IKM.SKY-174 (Ekstraksi)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Ekstraksi Pelarut"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K038",
+      "teks_metode": "US EPA Method 8015 C (2007)",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-FID"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K039",
+      "teks_metode": "IKM.SKY-173 (Ekstraksi)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Ekstraksi Pelarut"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K040",
+      "teks_metode": "US EPA Method 8082 A (2007)",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-ECD"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K041",
+      "teks_metode": "IKM.SKY-172 (Ekstraksi)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Ekstraksi Pelarut"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K042",
+      "teks_metode": "US EPA Method 8081 B (2007)",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-ECD"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K043",
+      "teks_metode": "IKM.SKY-138 (Ekstraksi)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Ekstraksi Pelarut"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K044",
+      "teks_metode": "US EPA Method 8270 E (2018)",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-MS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K045",
+      "teks_metode": "SM APHA 24th Ed, 3500-Cr B,2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K046",
+      "teks_metode": "SKALAR Method I233-001",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flow Injection Analysis (FIA)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K047",
+      "teks_metode": "SM APHA 24th Ed, 3030 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Filtrasi dan Pengawetan"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K048",
+      "teks_metode": "SM APHA 24th Ed, 3125 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-MS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K049",
+      "teks_metode": "US EPA Method 6020 B (2014)",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-MS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K050",
+      "teks_metode": "US EPA Method 200.7 (1994)",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-OES"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti; metode berbasis optik, tetapi alat yang tercatat di Form A1 adalah ICP-MS)"
+    },
+    {
+      "id": "K051",
+      "teks_metode": "SNI 9063: 2022",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling Mikrobiologi Air"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K052",
+      "teks_metode": "SM APHA 24th Ed, 9221 B & C, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "MPN (Tabung Ganda)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K053",
+      "teks_metode": "SM APHA 24th Ed, 9221 B, E & C, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "MPN (Tabung Ganda)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K054",
+      "teks_metode": "SM APHA 24th Ed, 9221 B, F & C, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "MPN (Tabung Ganda)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K055",
+      "teks_metode": "SNI 9241: 2024",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling Bioindikator"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K056",
+      "teks_metode": "IKM.SKY-144 (Kuantitatif)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Mikroskopi (Hitung Organisme)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K057",
+      "teks_metode": "SNI 8990: 2021",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling Air dan Air Limbah"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K058",
+      "teks_metode": "SM APHA 24th Ed, 2540 E, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K059",
+      "teks_metode": "SM APHA 24th Ed, 5220 C, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Titrimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K060",
+      "teks_metode": "US EPA DPD Method 8167",
+      "konteks_parameter": "",
+      "teknik": [
+        "Kolorimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K061",
+      "teks_metode": "SNI 6989.10: 2011",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K062",
+      "teks_metode": "SNI 06-6989.22: 2004",
+      "konteks_parameter": "",
+      "teknik": [
+        "Titrimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K063",
+      "teks_metode": "SM APHA 24th Ed, 3120 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-OES"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K064",
+      "teks_metode": "SM APHA 24th Ed, 3030 E, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Digesti Asam"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K065",
+      "teks_metode": "US EPA Method 6010 D (2018)",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-OES"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K066",
+      "teks_metode": "SNI 6964.8: 2015",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling Air Laut"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K067",
+      "teks_metode": "SM APHA 24th Ed, 2150 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Organoleptik (Visual/Bau/Rasa)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K068",
+      "teks_metode": "ASTM F2534-17",
+      "konteks_parameter": "",
+      "teknik": [
+        "Organoleptik (Visual/Bau/Rasa)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K069",
+      "teks_metode": "IKM.SKY-117 (Secchi Disc)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K070",
+      "teks_metode": "IKM.SKY-26 (DO meter)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Inkubasi dan Pengukuran DO (BOD)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K071",
+      "teks_metode": "SM APHA 24th Ed, 4500-P B.1, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Filtrasi dan Pengawetan"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K072",
+      "teks_metode": "SNI 19-6964.3: 2003",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K073",
+      "teks_metode": "US EPA Method 9060A (2004)",
+      "konteks_parameter": "",
+      "teknik": [
+        "TOC Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K074",
+      "teks_metode": "US EPA Method 3510 C (1996)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Ekstraksi Cair-Cair"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K075",
+      "teks_metode": "SM APHA 24th Ed, 3500 Cr B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K076",
+      "teks_metode": "IKM.SKY-141 (High Matrix Introduction)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi High Matrix Introduction"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K077",
+      "teks_metode": "ISO 9308-1: 2014",
+      "konteks_parameter": "",
+      "teknik": [
+        "Membrane Filtration"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K078",
+      "teks_metode": "SM APHA 24th Ed, 9222 D, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Membrane Filtration"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K079",
+      "teks_metode": "SM APHA 24th Ed, 2170 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Organoleptik (Visual/Bau/Rasa)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K080",
+      "teks_metode": "SM APHA 24th Ed, 3500-Ca B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Titrimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K081",
+      "teks_metode": "ASTM D1067-06",
+      "konteks_parameter": "",
+      "teknik": [
+        "Titrimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K082",
+      "teks_metode": "SM APHA 24th Ed, 2320 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Titrimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K083",
+      "teks_metode": "SM APHA 24th Ed, 4500-NO3 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K084",
+      "teks_metode": "US EPA Method 5021 A (2014)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Headspace"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K085",
+      "teks_metode": "US EPA Method 8260 D (2018)",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-MS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K086",
+      "teks_metode": "IKM.SKY-270 (Ekstraksi)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Ekstraksi Pelarut"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K087",
+      "teks_metode": "SM APHA 24th Ed, 4500 Cl- B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Titrimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K088",
+      "teks_metode": "SM APHA 24th Ed, 4500 F- D, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K089",
+      "teks_metode": "SM APHA 24th Ed, 4500 SO42- E, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Turbidimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K090",
+      "teks_metode": "SM APHA 24th Ed, 4500 NO2 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K091",
+      "teks_metode": "SM APHA 24th Ed, 4500 NO3 B, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K092",
+      "teks_metode": "SM APHA 24th Ed, 4500 NH3 F, 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K093",
+      "teks_metode": "IKM.SKY-170 (Gas Chromatography)",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-MS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K094",
+      "teks_metode": "SNI 19-7119.6: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Penentuan Lokasi Sampling Udara Ambien"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K095",
+      "teks_metode": "SNI 19-7119.9: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Penentuan Lokasi Sampling Udara Ambien"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K096",
+      "teks_metode": "IKM.SKY-124 (Thermometer digital)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Termometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K097",
+      "teks_metode": "IKM.SKY-125 (Pressure meter)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K098",
+      "teks_metode": "SNI 7119.3: 2017",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Udara"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K099",
+      "teks_metode": "IKM.SKY-66 (CO Meter)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K100",
+      "teks_metode": "SNI 7119.2: 2017",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K101",
+      "teks_metode": "SNI 7119.7: 2017",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K102",
+      "teks_metode": "SNI 7119.8: 2017",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K103",
+      "teks_metode": "IKM.SKY-188 (Inductively Coupled Plasma)",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-OES"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K104",
+      "teks_metode": "SNI 7119.14: 2016",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Udara"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K105",
+      "teks_metode": "SNI 7119.15: 2016",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Udara"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K106",
+      "teks_metode": "SNI 13-4703: 1998",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Udara"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K107",
+      "teks_metode": "MASA Method-101: 1998",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-FID"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K108",
+      "teks_metode": "SNI 19-7119.1: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K109",
+      "teks_metode": "MASA Method-701: 1998",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K110",
+      "teks_metode": "US EPA Compendium Method TO-2 (1999)",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-MS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K111",
+      "teks_metode": "SNI 7230: 2023",
+      "konteks_parameter": "",
+      "teknik": [
+        "Penentuan Titik Sampling Udara Tempat Kerja"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K112",
+      "teks_metode": "SNI 7324: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling Pencemar Udara Tempat Kerja (Personal)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K113",
+      "teks_metode": "SNI 7062: 2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K114",
+      "teks_metode": "IKM.SKY-126 (Thermal Anemometer)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K115",
+      "teks_metode": "IKM.SKY-124 (Thermometer Digital)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Termometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K116",
+      "teks_metode": "IKM.SKY-125 (Pressure Meter)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K117",
+      "teks_metode": "IKM.SKY-130 (Hygrometer)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K118",
+      "teks_metode": "IKM.SKY-131 (EMF Field Tester)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K119",
+      "teks_metode": "SNI 16-7060: 2004",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K120",
+      "teks_metode": "SNI 7231: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sound Level Meter (Kebisingan)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K121",
+      "teks_metode": "IKM.SKY-236 (Noise Dose Meter)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sound Level Meter (Kebisingan)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K122",
+      "teks_metode": "SNI 7186: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Vibration Meter (Getaran)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K123",
+      "teks_metode": "SNI 7054: 2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Vibration Meter (Getaran)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K124",
+      "teks_metode": "SNI 16-7061: 2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K125",
+      "teks_metode": "SNI 16-7058: 2004",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Udara"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K126",
+      "teks_metode": "IKM.SKY-192 (Gravimetri)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Udara"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K127",
+      "teks_metode": "SNI 7325: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Udara"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K128",
+      "teks_metode": "IKM.SKY-235 (Light Scattering)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Light Scattering (Aerosol Monitor)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K129",
+      "teks_metode": "IKM.SKY-151 (Spektrofotometri)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K130",
+      "teks_metode": "IKM.SKY-152 (Spektrofotometri)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K131",
+      "teks_metode": "IKM.SKY-114 (CO2 Meter)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K132",
+      "teks_metode": "IKM.SKY-196 (O2 Meter)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Langsung (Direct Reading)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K133",
+      "teks_metode": "SNI 8605: 2018",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K134",
+      "teks_metode": "OSHA Method ID-125G",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-OES"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K135",
+      "teks_metode": "NIOSH Method 6016: 2016",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K136",
+      "teks_metode": "NIOSH Method 1501:2003",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-MS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K137",
+      "teks_metode": "NIOSH Method 7906: 2014",
+      "konteks_parameter": "",
+      "teknik": [
+        "Kromatografi Ion (IC)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K138",
+      "teks_metode": "NIOSH Method 7907: 2014",
+      "konteks_parameter": "",
+      "teknik": [
+        "Kromatografi Ion (IC)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K139",
+      "teks_metode": "NIOSH Method 1500: 2003",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-FID"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K140",
+      "teks_metode": "SNI 9099: 2024",
+      "konteks_parameter": "",
+      "teknik": [
+        "Kultur dan Hitung Koloni"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K141",
+      "teks_metode": "SNI 8427: 2017",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sound Level Meter (Kebisingan)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K142",
+      "teks_metode": "DIN 4150-3",
+      "konteks_parameter": "",
+      "teknik": [
+        "Vibration Meter (Getaran)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K143",
+      "teks_metode": "ISO 2631-2: 2003",
+      "konteks_parameter": "",
+      "teknik": [
+        "Vibration Meter (Getaran)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K144",
+      "teks_metode": "US EPA Method 1 (2023)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Penentuan Titik Lintas Cerobong"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K145",
+      "teks_metode": "US EPA Method 1A (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Penentuan Titik Lintas Cerobong"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K146",
+      "teks_metode": "SNI 7117.13: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Penentuan Titik Lintas Cerobong"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K147",
+      "teks_metode": "US EPA Method 2 (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Aliran Gas Cerobong"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K148",
+      "teks_metode": "SNI 7117-14: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Aliran Gas Cerobong"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K149",
+      "teks_metode": "SNI 7117.21: 2021",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Aliran Gas Cerobong"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K150",
+      "teks_metode": "SNI 7117.21: 2021",
+      "konteks_parameter": "Partikulat",
+      "teknik": [
+        "Gravimetri Partikulat Emisi (Isokinetik)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K151",
+      "teks_metode": "US EPA Method 3 (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Aliran Gas Cerobong"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K152",
+      "teks_metode": "SNI 7117-15: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Aliran Gas Cerobong"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K153",
+      "teks_metode": "US EPA Method 4 (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Aliran Gas Cerobong"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K154",
+      "teks_metode": "SNI 7117-16: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Pengukuran Aliran Gas Cerobong"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K155",
+      "teks_metode": "IKM..SKY-106 (Opacity Meter)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Opasitas"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K156",
+      "teks_metode": "SNI 19-7117.11: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Opasitas"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K157",
+      "teks_metode": "US EPA Method 5 (2020)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Emisi (Isokinetik)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K158",
+      "teks_metode": "US EPA Method 17 (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Emisi (Isokinetik)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K159",
+      "teks_metode": "SNI 7117.17: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Emisi (Isokinetik)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K160",
+      "teks_metode": "US EPA 40 CFR Appendix F Part 60 Procedure 2 (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri Partikulat Emisi (Isokinetik)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K161",
+      "teks_metode": "US EPA Method 29 (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-OES"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K162",
+      "teks_metode": "SNI 7117-20: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-OES"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K163",
+      "teks_metode": "US EPA Method 30B (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Mercury Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K164",
+      "teks_metode": "SNI 19-7117.5: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K165",
+      "teks_metode": "US EPA Method 7E (2020)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flue Gas Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K166",
+      "teks_metode": "US EPA 40 CFR Appendix F Part 60 Procedure 1 (2023)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flue Gas Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K167",
+      "teks_metode": "SNI 7117.21: 2021 Part 5.1.3",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flue Gas Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K168",
+      "teks_metode": "US EPA Method 3A (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flue Gas Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K169",
+      "teks_metode": "US EPA Method 10 (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flue Gas Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K170",
+      "teks_metode": "SNI 7117.18: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K171",
+      "teks_metode": "US EPA Method 6C (2017)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flue Gas Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K172",
+      "teks_metode": "SNI 19-7117.6: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K173",
+      "teks_metode": "SNI 19-7117.8: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K174",
+      "teks_metode": "US EPA Method 26 (2019)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Kromatografi Ion (IC)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K175",
+      "teks_metode": "SNI 19-7117.9: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K176",
+      "teks_metode": "IKM.SKY-85 (Flue Gas Analysis)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Flue Gas Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K177",
+      "teks_metode": "SNI 7117.19: 2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri UV-Vis"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K178",
+      "teks_metode": "US EPA Method 0030 (1986)",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-MS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K179",
+      "teks_metode": "US EPA Method 0023A (1996)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling Emisi Dioksin dan Furan"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K180",
+      "teks_metode": "SNI 7118-2: 2018",
+      "konteks_parameter": "",
+      "teknik": [
+        "Opasitas"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K181",
+      "teks_metode": "SNI 09-7118.1: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Automotive Emission Gas Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K182",
+      "teks_metode": "SNI 09-7118.3: 2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Automotive Emission Gas Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K183",
+      "teks_metode": "US EPA Method 1311 (1992)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi TCLP (Leaching)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K184",
+      "teks_metode": "US EPA Method 7473 (2007)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Mercury Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K185",
+      "teks_metode": "IKM.SKY-224 (Ion Chromatography)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Kromatografi Ion (IC)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K186",
+      "teks_metode": "IKM.SKY-224 (Ion Chromatography)",
+      "konteks_parameter": "Preparasi",
+      "teknik": [
+        "Preparasi Sampel IC (Pengenceran/Filtrasi)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K187",
+      "teks_metode": "SNI 8520: 2018",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling Limbah B3 Padat"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K188",
+      "teks_metode": "US EPA Method 3051 A (2007)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Digesti Microwave"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K189",
+      "teks_metode": "US EPA Method 3060 A (1996)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Digesti Alkali"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K190",
+      "teks_metode": "US EPA Method 9056 A (2007)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Kromatografi Ion (IC)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K191",
+      "teks_metode": "US EPA Method 9071 B (1998)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K192",
+      "teks_metode": "IKM. SKY-166 (Inductively Coupled Plasma)",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-OES"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K193",
+      "teks_metode": "ISO 10694: 1995",
+      "konteks_parameter": "",
+      "teknik": [
+        "TOC Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K194",
+      "teks_metode": "US EPA Method 3541 C (1994)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Ekstraksi Soxhlet"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K195",
+      "teks_metode": "US EPA Method 3541 (1994)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Ekstraksi Soxhlet"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K196",
+      "teks_metode": "US EPA Method 3570 (2002)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Ekstraksi Pelarut"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K197",
+      "teks_metode": "ASTM C136-06",
+      "konteks_parameter": "",
+      "teknik": [
+        "Analisis Ayak (Sieve)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K198",
+      "teks_metode": "ASTM C117-95",
+      "konteks_parameter": "",
+      "teknik": [
+        "Analisis Ayak (Sieve)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K199",
+      "teks_metode": "ASTM E-729-96 (2014)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Uji Toksisitas Akut (Bioassay)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K200",
+      "teks_metode": "EN 15936: 2012",
+      "konteks_parameter": "",
+      "teknik": [
+        "TOC Analyzer"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K201",
+      "teks_metode": "SNI 9241:2024",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling Bioindikator"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K202",
+      "teks_metode": "SNI 03-3401: 1994",
+      "konteks_parameter": "",
+      "teknik": [
+        "Mikroskopi (Hitung Organisme)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi (kurang pasti)"
+    },
+    {
+      "id": "K203",
+      "teks_metode": "IKM. SKY-281 (Microwave Digestion)",
+      "konteks_parameter": "",
+      "teknik": [
+        "Preparasi Digesti Microwave"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K204",
+      "teks_metode": "ASTM 6349-13",
+      "konteks_parameter": "",
+      "teknik": [
+        "ICP-OES"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K205",
+      "teks_metode": "ASTM D7348-08",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K206",
+      "teks_metode": "ASTM D3173-03",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K207",
+      "teks_metode": "ASTM D2216-19",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K208",
+      "teks_metode": "ASTM D93-02A",
+      "konteks_parameter": "",
+      "teknik": [
+        "Titik Nyala (Pensky-Martens)"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K209",
+      "teks_metode": "IEC 61619 (1997)",
+      "konteks_parameter": "",
+      "teknik": [
+        "GC-ECD"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": "Usulan AI, verifikasi"
+    },
+    {
+      "id": "K210",
+      "teks_metode": "SNI 6989.84:2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "AAS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K211",
+      "teks_metode": "SNI 06-6989.23-2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Direct reading"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K212",
+      "teks_metode": "SNI 6989.11:2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Direct reading"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K213",
+      "teks_metode": "SNI 6989.1:2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Direct reading"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K214",
+      "teks_metode": "SNI 06-6989.29-2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K215",
+      "teks_metode": "SNI 6989.27:2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K216",
+      "teks_metode": "SNI 6989.2:2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K217",
+      "teks_metode": "SNI 6989.3:2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K218",
+      "teks_metode": "SNI 6989.72:2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "BOD"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K219",
+      "teks_metode": "ASTM D7678-17-2022",
+      "konteks_parameter": "",
+      "teknik": [
+        "FTIR"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K220",
+      "teks_metode": "SNI 06-6989.9-2004",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K221",
+      "teks_metode": "SNI 6989.19:2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Titrimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K222",
+      "teks_metode": "SNI 6989.20:2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K223",
+      "teks_metode": "SNI 6989.71:2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K224",
+      "teks_metode": "SNI 06-6989.14-2004",
+      "konteks_parameter": "",
+      "teknik": [
+        "BOD"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K225",
+      "teks_metode": "SNI 6989.31:2021",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K226",
+      "teks_metode": "SNI 6989.68:2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "AAS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K227",
+      "teks_metode": "SNI 8995:2021",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K228",
+      "teks_metode": "SNI 6989.68-2009",
+      "konteks_parameter": "",
+      "teknik": [
+        "AAS"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K229",
+      "teks_metode": "SNI 8990:2021",
+      "konteks_parameter": "",
+      "teknik": [
+        "Sampling"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K230",
+      "teks_metode": "SNI 6989.84-2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K231",
+      "teks_metode": "IK 05.5-06, HACH Method 8014",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K232",
+      "teks_metode": "IK 05.5-19, HACH Method 8029",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K233",
+      "teks_metode": "SNI 06-6989.30-2005",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K234",
+      "teks_metode": "SNI 6989-31-2021",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K235",
+      "teks_metode": "SNI 6989.11-2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Direct reading"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K236",
+      "teks_metode": "SNI 6989.2-2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K237",
+      "teks_metode": "SNI 6989.3-2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K238",
+      "teks_metode": "SNI 6989.79-2011",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K239",
+      "teks_metode": "SNI 6989.1-2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Konduktimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K240",
+      "teks_metode": "SNI 6989.10-2011",
+      "konteks_parameter": "",
+      "teknik": [
+        "Gravimetri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    },
+    {
+      "id": "K241",
+      "teks_metode": "SNI 6989.20-2019",
+      "konteks_parameter": "",
+      "teknik": [
+        "Spektrofotometri"
+      ],
+      "cara_cocok": "persis",
+      "status": "Aktif",
+      "catatan": ""
+    }
+  ],
+  "daftar_teknik": [
+    {
+      "nama": "Sampling Air dan Air Limbah",
+      "kompleksitas": "Tinggi",
+      "catatan": "Programkan kunjungan pertama"
+    },
+    {
+      "nama": "Termometri",
+      "kompleksitas": "Rendah",
+      "catatan": ""
+    },
+    {
+      "nama": "Konduktometri",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    },
+    {
+      "nama": "Nefelometri",
+      "kompleksitas": "Rendah",
+      "catatan": ""
+    },
+    {
+      "nama": "Gravimetri",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    },
+    {
+      "nama": "Spektrofotometri UV-Vis",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "Organoleptik (Visual/Bau/Rasa)",
+      "kompleksitas": "Rendah",
+      "catatan": ""
+    },
+    {
+      "nama": "Pengukuran Langsung (Direct Reading)",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    },
+    {
+      "nama": "Potensiometri",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    },
+    {
+      "nama": "Inkubasi dan Pengukuran DO (BOD)",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    },
+    {
+      "nama": "Elektroda Membran (DO Meter)",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    },
+    {
+      "nama": "Preparasi Digesti Persulfat",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    },
+    {
+      "nama": "Titrimetri",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    },
+    {
+      "nama": "Spektroskopi Inframerah (FTIR)",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "GC-FID",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "GC-ECD",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "GC-MS",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "ICP-MS",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "ICP-OES",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "Sampling Mikrobiologi Air",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "AAS",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "Direct reading",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    },
+    {
+      "nama": "Spektrofotometri",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "BOD",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    },
+    {
+      "nama": "FTIR",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "Sampling",
+      "kompleksitas": "Tinggi",
+      "catatan": ""
+    },
+    {
+      "nama": "Konduktimetri",
+      "kompleksitas": "Sedang",
+      "catatan": ""
+    }
+  ],
+  "kata_kunci_insitu": [
+    "sampling",
+    "pengambilan contoh",
+    "suhu",
+    "pH"
+  ]
 }
