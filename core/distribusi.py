@@ -32,6 +32,7 @@ POLA_LOKASI_FORM = re.compile(r"in\s*-?\s*situ|on\s*-?\s*site|lapangan", re.IGNO
 
 PERLU_REVIEW = "Perlu review"
 INFO = "Info"
+GALAT = "Galat"  # menghalangi persetujuan dan pembuatan file
 
 
 # ------------------------------------------------------------------------- pembantu
@@ -303,24 +304,24 @@ def validasi_rencana(baris: list, rencana: Rencana) -> list:
         kom = kombinasi.get(kunci)
         label = f'{rapikan(b.get("parameter", ""))[:40]} ({b["teknik"]})'
         if kom is None:
-            masalah.append((PERLU_REVIEW, f"{label}: kombinasi tidak ditemukan di Form A1 hasil klasifikasi."))
+            masalah.append((GALAT, f"{label}: kombinasi tidak ditemukan di Form A1 hasil klasifikasi."))
             continue
         if kunci in terlihat:
             masalah.append((INFO, f"{label}: kombinasi yang sama muncul lebih dari sekali dalam rencana."))
         terlihat.add(kunci)
         if b.get("kunjungan") not in KUNJUNGAN:
-            masalah.append((PERLU_REVIEW, f"{label}: kunjungan belum ditentukan."))
+            masalah.append((GALAT, f"{label}: kunjungan belum ditentukan."))
         if b.get("lokasi") not in LOKASI:
-            masalah.append((PERLU_REVIEW, f"{label}: lokasi belum ditentukan (pilih Laboratorium atau Insitu)."))
+            masalah.append((GALAT, f"{label}: lokasi belum ditentukan (pilih Laboratorium atau Insitu)."))
         param = rapikan(b.get("parameter", ""))
         if not param:
-            masalah.append((PERLU_REVIEW, f"{label}: parameter kosong."))
+            masalah.append((GALAT, f"{label}: parameter kosong."))
         else:
             sah = {norm(a) for a in kom.analit} | {norm(kom.parameter_asli)}
             asing = [x for x in pecah_analit(param) if norm(x) not in sah]
             if asing:
                 masalah.append(
-                    (PERLU_REVIEW, f"{label}: bagian parameter tidak ditemukan pada baris {kom.baris_sumber} Form A1: "
+                    (GALAT, f"{label}: bagian parameter tidak ditemukan pada baris {kom.baris_sumber} Form A1: "
                      + "; ".join(asing))
                 )
     return masalah

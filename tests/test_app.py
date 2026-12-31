@@ -83,3 +83,44 @@ def test_tampilan_distribusi_dengan_kamus(tmp_path):
     assert nilai[9:13] == ["3", "2", "2", "7 / 7"]
     assert any("disetujui" in b.label.lower() or "Setujui" in b.label for b in at.button)
     assert any("Pemeriksaan lolos" in s.value for s in at.success)
+
+
+def test_tab_buat_form_witness(tmp_path):
+    """Setelah rencana disetujui, tab Buat Form Witness menampilkan pratinjau dan tombol unduh."""
+    if CONTOH is None:
+        return
+    import json
+    from core.distribusi import susun_rencana
+    from core.klasifikasi import Kamus, klasifikasikan
+    from core.reader import read_form_a1
+
+    kamus_json = {
+        "versi": 2,
+        "aturan": [
+            {"id": "K001", "teks_metode": "JIS M 8109-1996", "konteks_parameter": "Moisture", "teknik": ["Moisture Content"]},
+            {"id": "K002", "teks_metode": "JIS M 8109-1996", "konteks_parameter": "Sampling", "teknik": ["Sampling Mineral"]},
+            {"id": "K003", "teks_metode": "IKL-7.2.1.1 (XRF Press Pellet Method & Fuse Bead Method)",
+             "teknik": ["XRF Press Pellet", "XRF Fuse Bead"]},
+        ],
+        "daftar_teknik": [], "kata_kunci_insitu": ["sampling"],
+    }
+    berkas = tmp_path / "kamus.json"
+    berkas.write_text(json.dumps(kamus_json), encoding="utf-8")
+    skrip = SKRIP.format(akar=str(AKAR), nama="form_A1.xlsx", isi=f"return open({CONTOH!r}, 'rb').read()")
+    skrip = skrip.replace("import app\n", f"import app\nfrom pathlib import Path\napp.BERKAS_KAMUS = Path({str(berkas)!r})\n")
+    at = AppTest.from_string(skrip).run(timeout=90)
+    assert not at.exception, at.exception
+    assert any("Rencana belum disetujui" in i.value for i in at.info)  # belum ada persetujuan
+
+    # siapkan rencana yang sama seperti yang akan dibuat aplikasi, lalu setujui
+    kamus = Kamus.dari_json(berkas.read_text(encoding="utf-8"))
+    hasil = read_form_a1(open(CONTOH, "rb").read())
+    rencana = susun_rencana(hasil, klasifikasikan(hasil, kamus), kamus)
+    akhir = [{"kombinasi_id": p.kombinasi_id, "teknik": p.teknik, "kunjungan": p.kunjungan, "lokasi": p.lokasi,
+              "parameter": p.parameter} for p in rencana.penempatan]
+    at.session_state["rencana_disetujui"] = {"cuplikan": "x", "baris": akhir, "kapasitas": [0, 0, 0]}
+    at.run(timeout=90)
+    assert not at.exception, at.exception
+    assert not any("Rencana belum disetujui" in i.value for i in at.info)
+    assert [b.label for b in at.get("download_button")].count("Unduh Form Witness (.xlsx)") == 1
+    assert not at.error, [e.value for e in at.error]

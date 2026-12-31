@@ -3,6 +3,7 @@
 File ini hanya berisi tampilan. Logika ada di core/reader.py (membaca Form A1) dan
 core/klasifikasi.py (kamus dan klasifikasi teknik); penyusun tabel ada di core/tampilan.py.
 """
+import datetime
 import hashlib
 import json
 from pathlib import Path
@@ -13,6 +14,9 @@ import streamlit as st
 from core.distribusi import (
     KUNJUNGAN, LOKASI, bangun_kombinasi, kombinasi_per_teknik, matriks_cakupan, susun_rencana,
     urutkan_teknik, validasi_rencana,
+)
+from core.generator import (
+    PILIHAN_LABEL_ASESMEN, GeneratorError, buat_form_witness, siapkan_baris_cetak, teks_tanggal,
 )
 from core.klasifikasi import (
     BELUM, KOLOM_KAMUS, PERLU_REVIEW, TERIDENTIFIKASI, TINGKAT_KOMPLEKSITAS, Kamus, KamusError,
@@ -26,6 +30,7 @@ from core.tampilan import (
 )
 
 BERKAS_KAMUS = Path(__file__).parent / "data" / "kamus_teknik.json"
+BERKAS_TEMPLATE = Path(__file__).parent / "data" / "Form_Witness.xlsx"
 
 
 @st.cache_data(show_spinner=False)
@@ -34,6 +39,10 @@ def _baca(data: bytes, pecah: bool = True):
         return read_form_a1(data, pecah_multi_analit=pecah), None
     except ReaderError as exc:
         return None, str(exc)
+
+
+def _tampil_masalah(tingkat: str, pesan: str) -> None:
+    {"Galat": st.error, "Perlu review": st.warning}.get(tingkat, st.info)(pesan)
 
 
 def _s(nilai) -> str:
@@ -364,7 +373,7 @@ def _tampilkan_distribusi(hasil, klas) -> None:
     ]
     rencana = susun_rencana(hasil, klas, kamus, n_bawaan, n_khusus, kapasitas)
     for tingkat, pesan in rencana.peringatan:
-        (st.warning if tingkat == "Perlu review" else st.info)(pesan)
+        _tampil_masalah(tingkat, pesan)
 
     kom_idx = {(k.kombinasi_id, norm(k.teknik)): k for k in rencana.kombinasi}
     koreksi = st.session_state["rencana_koreksi"]
@@ -444,20 +453,106 @@ def _tampilkan_distribusi(hasil, klas) -> None:
     if not masalah:
         st.success("Pemeriksaan lolos: semua teknik terwakili, lokasi terisi, dan parameter berasal dari Form A1.")
     for tingkat, pesan in masalah:
-        (st.warning if tingkat == "Perlu review" else st.info)(pesan)
+        _tampil_masalah(tingkat, pesan)
+    ada_galat = any(t == "Galat" for t, _ in masalah)
 
     st.markdown("**4. Persetujuan**")
     cuplikan = json.dumps(akhir, sort_keys=True, ensure_ascii=False)
     disetujui = st.session_state.get("rencana_disetujui")
-    if st.button("Setujui rencana ini", type="primary"):
+    if ada_galat:
+        st.caption("Perbaiki dulu pesan berwarna merah di atas sebelum rencana bisa disetujui.")
+    if st.button("Setujui rencana ini", type="primary", disabled=ada_galat):
         st.session_state["rencana_disetujui"] = {"cuplikan": cuplikan, "baris": akhir, "kapasitas": per_kunjungan}
         disetujui = st.session_state["rencana_disetujui"]
     if disetujui and disetujui["cuplikan"] == cuplikan:
-        st.success(f"Rencana disetujui ({len(akhir)} witness). Pembuatan Form Witness (Excel) dikerjakan di Tahap 4.")
+        st.success(f"Rencana disetujui ({len(akhir)} witness). Lanjutkan di tab Buat Form Witness untuk mengunduh Excel.")
     elif disetujui:
         st.warning("Rencana berubah sejak disetujui. Tekan 'Setujui rencana ini' lagi bila sudah final.")
     if per_kunjungan and sum(per_kunjungan) and masalah:
         st.caption("Peringatan di atas tidak menghalangi persetujuan, tetapi sebaiknya ditinjau lebih dulu.")
+
+
+# ------------------------------------------------------------------- buat Form Witness
+
+
+def _tampilkan_pembuat(hasil, klas) -> None:
+    kamus = st.session_state["kamus_aktif"]
+    disetujui = st.session_state.get("rencana_disetujui")
+    if not disetujui:
+        st.info(
+            "Rencana belum disetujui. Buka tab Distribusi Witness, periksa rencananya, lalu tekan "
+            "'Setujui rencana ini'. File Form Witness hanya dibuat dari rencana yang sudah disetujui."
+        )
+        return
+    baris = disetujui["baris"]
+    st.caption(
+        f"Rencana yang disetujui: {len(baris)} witness. Aplikasi mengisi hanya kolom Rencana (Bidang, Produk, Lokasi, "
+        "Parameter, Metode uji). Kolom Realisasi, Witness tambahan, dan Kesimpulan dibiarkan seperti template."
+    )
+
+    rencana = susun_rencana(hasil, klas, kamus)  # hanya untuk daftar kombinasi dan teknik yang berlaku saat ini
+    kom_idx = {(k.kombinasi_id, norm(k.teknik)): k for k in rencana.kombinasi}
+    masalah = validasi_rencana(baris, rencana)
+    for tingkat, pesan in masalah:
+        _tampil_masalah(tingkat, pesan)
+    if any(t == "Galat" for t, _ in masalah):
+        st.error(
+            "File belum bisa dibuat karena rencana tidak lagi sesuai dengan Form A1/kamus saat ini. "
+            "Kembali ke tab Distribusi Witness, perbaiki, lalu setujui ulang."
+        )
+        return
+    try:
+        cetak = siapkan_baris_cetak(baris, kom_idx)
+    except GeneratorError as exc:
+        st.error(str(exc))
+        return
+
+    st.markdown("**Pratinjau isi Form Witness**")
+    st.dataframe(
+        pd.DataFrame(
+            [{"Kunjungan": c["kunjungan"], "Bidang": c["bidang"], "Produk": " ".join(c["produk"].split()),
+              "Lokasi": c["lokasi"], "Parameter": c["parameter"], "Metode uji": " ".join(c["metode"].split())}
+             for c in cetak]
+        ),
+        hide_index=True, width="stretch",
+    )
+
+    k1, k2 = st.columns(2)
+    hari_ini = datetime.date.today()
+    tanggal = k1.text_input(
+        "Tanggal perencanaan program (kapan witness plan dibuat)", value=teks_tanggal(hari_ini.month, hari_ini.year),
+        key="tanggal_perencanaan",
+    )
+    label = k2.selectbox(
+        "Label kunjungan pertama", PILIHAN_LABEL_ASESMEN, key="label_asesmen",
+        help="Asesmen Awal dan Asesmen Ulang diperlakukan sama. 'Ikut template' mempertahankan tulisan di template.",
+    )
+    template_unggah = st.file_uploader(
+        "Gunakan template Form Witness lain (opsional)", type=["xlsx"], key="template_witness",
+        help="Tanpa ini, aplikasi memakai data/Form_Witness.xlsx dari repositori.",
+    )
+    try:
+        template = template_unggah.getvalue() if template_unggah is not None else BERKAS_TEMPLATE.read_bytes()
+    except OSError:
+        st.error(
+            "Template Form Witness tidak ditemukan di repositori (data/Form_Witness.xlsx). "
+            "Unggah templatenya pada isian di atas atau tambahkan ke folder data di GitHub."
+        )
+        return
+    try:
+        data = buat_form_witness(template, cetak, tanggal.strip() or teks_tanggal(hari_ini.month, hari_ini.year), label)
+    except GeneratorError as exc:
+        st.error(str(exc))
+        return
+    st.download_button(
+        "Unduh Form Witness (.xlsx)", data=data, type="primary",
+        file_name=f"Form_Witness_{hari_ini.isoformat()}.xlsx",
+        mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    )
+    st.caption(
+        "Bagian Witness tambahan dikosongkan untuk Anda isi manual. Periksa hasilnya di Excel sebelum dipakai, "
+        "terutama tinggi baris pada teks yang panjang."
+    )
 
 
 # ------------------------------------------------------------------ pratinjau Tahap 1
@@ -537,8 +632,8 @@ def halaman(file) -> None:
                 rencana_file_id=fid, rencana_koreksi={}, witness_manual=[], n_khusus={}, rencana_disetujui=None
             )
 
-    tab_pratinjau, tab_klasifikasi, tab_distribusi, tab_kamus = st.tabs(
-        ["Upload & Pratinjau", "Klasifikasi Teknik", "Distribusi Witness", "Kamus Teknik"]
+    tab_pratinjau, tab_klasifikasi, tab_distribusi, tab_pembuat, tab_kamus = st.tabs(
+        ["Upload & Pratinjau", "Klasifikasi Teknik", "Distribusi Witness", "Buat Form Witness", "Kamus Teknik"]
     )
 
     with tab_kamus:  # dirender lebih dulu agar klasifikasi memakai kamus terbaru
@@ -565,14 +660,21 @@ def halaman(file) -> None:
             st.error(galat)
         else:
             _tampilkan_distribusi(hasil, klas)
+    with tab_pembuat:
+        if file is None:
+            st.info("Unggah file Form A1 (.xlsx) terlebih dahulu.")
+        elif galat:
+            st.error(galat)
+        else:
+            _tampilkan_pembuat(hasil, klas)
 
 
 def utama() -> None:
     st.set_page_config(page_title="Witness Program Generator", layout="wide")
     st.title("Witness Program Generator")
     st.caption(
-        "Tahap 1 – Excel Reader, Tahap 2 – Klasifikasi Teknik, dan Tahap 3 – Distribusi Witness. Pembuatan Form Witness "
-        "(Excel) dikerjakan pada tahap berikutnya. File Form A1 diproses di memori dan tidak disimpan ke disk oleh aplikasi ini."
+        "Alur: unggah Form A1, klasifikasikan teknik (Kamus Teknik), atur dan setujui distribusi witness, lalu unduh "
+        "Form Witness. File diproses di memori dan tidak disimpan ke disk oleh aplikasi ini."
     )
     file = st.file_uploader("Unggah Form A1 (.xlsx)", type=["xlsx"])
     halaman(file)
