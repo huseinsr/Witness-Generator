@@ -343,6 +343,7 @@ def _baris_dasar(rencana, kom_idx: dict, manual: list, koreksi: dict) -> list:
         )
     for b in baris:
         b.update(koreksi.get(b["kunci"], {}))
+    baris.sort(key=lambda b: KUNJUNGAN.index(b["kunjungan"]) if b["kunjungan"] in KUNJUNGAN else len(KUNJUNGAN))
     return baris
 
 
@@ -381,8 +382,10 @@ def _tampilkan_distribusi(hasil, klas) -> None:
 
     st.markdown("**2. Rencana witness**")
     st.caption(
-        "Ubah Kunjungan, Parameter (boleh sebagian analit dari baris yang sama), atau Lokasi langsung di tabel. "
-        "Centang Hapus untuk mengeluarkan satu witness. Perubahan Anda tetap tersimpan selama file yang sama dipakai."
+        "Tabel diurutkan menurut kunjungan. Untuk memindahkan witness ke kunjungan lain, pakai panel 'Pindahkan witness "
+        "ke kunjungan lain' di bawah tabel (atau klik dua kali sel Kunjungan). Parameter boleh dikurangi menjadi sebagian "
+        "analit dari baris yang sama; Lokasi bisa diubah; centang Hapus untuk mengeluarkan satu witness. "
+        "Perubahan Anda tetap tersimpan selama file yang sama dipakai."
     )
     df = pd.DataFrame(
         [
@@ -421,6 +424,30 @@ def _tampilkan_distribusi(hasil, klas) -> None:
          "lokasi": _s(r["Lokasi"]), "parameter": _s(r["Parameter"])}
         for _, r in diedit.iterrows() if not bool(r["Hapus"])
     ]
+
+    pesan_pindah = st.session_state.pop("pesan_pindah", "")
+    if pesan_pindah:
+        st.success(pesan_pindah)
+    with st.expander("Pindahkan witness ke kunjungan lain", expanded=True):
+        opsi_pindah = {}
+        for _, rr in diedit.iterrows():
+            if bool(rr["Hapus"]):
+                continue
+            label = f'{rr["Kunjungan"]} | {rr["Teknik"]} | {_s(rr["Parameter"])[:35]} | {_s(rr["Produk"])[:25]}'
+            while label in opsi_pindah:
+                label += " ·"
+            opsi_pindah[label] = rr["Kunci"]
+        versi_pindah = st.session_state.get("pindah_versi", 0)
+        dipilih = st.multiselect(
+            "Witness yang dipindahkan (boleh lebih dari satu)", list(opsi_pindah), key=f"pindah_pilih_{versi_pindah}"
+        )
+        tujuan = st.selectbox("Pindahkan ke kunjungan", KUNJUNGAN, key="pindah_tujuan")
+        if st.button("Pindahkan", key="pindah_tombol", disabled=not dipilih):
+            for label in dipilih:
+                koreksi.setdefault(opsi_pindah[label], {})["kunjungan"] = tujuan
+            st.session_state["pindah_versi"] = versi_pindah + 1
+            st.session_state["pesan_pindah"] = f"{len(dipilih)} witness dipindahkan ke {tujuan}."
+            st.rerun()
 
     with st.expander("Tambah witness manual (menambah atau mengganti kombinasi)"):
         t_pilih = st.selectbox("Teknik", urutan, key="man_teknik")

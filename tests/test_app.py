@@ -124,3 +124,50 @@ def test_tab_buat_form_witness(tmp_path):
     assert not any("Rencana belum disetujui" in i.value for i in at.info)
     assert [b.label for b in at.get("download_button")].count("Unduh Form Witness (.xlsx)") == 1
     assert not at.error, [e.value for e in at.error]
+
+
+def _app_dengan_kamus(tmp_path):
+    import json
+    kamus = {
+        "versi": 2,
+        "aturan": [
+            {"id": "K001", "teks_metode": "JIS M 8109-1996", "konteks_parameter": "Moisture", "teknik": ["Moisture Content"]},
+            {"id": "K002", "teks_metode": "JIS M 8109-1996", "konteks_parameter": "Sampling", "teknik": ["Sampling Mineral"]},
+            {"id": "K003", "teks_metode": "IKL-7.2.1.1 (XRF Press Pellet Method & Fuse Bead Method)",
+             "teknik": ["XRF Press Pellet", "XRF Fuse Bead"]},
+            {"id": "K004", "teks_metode": "IKL-7.2.1.2 (Gravimetri)", "teknik": ["Gravimetri"]},
+        ],
+        "daftar_teknik": [], "kata_kunci_insitu": ["sampling"],
+    }
+    berkas = tmp_path / "kamus.json"
+    berkas.write_text(json.dumps(kamus), encoding="utf-8")
+    skrip = SKRIP.format(akar=str(AKAR), nama="form_A1.xlsx", isi=f"return open({CONTOH!r}, 'rb').read()")
+    skrip = skrip.replace("import app\n", f"import app\nfrom pathlib import Path\napp.BERKAS_KAMUS = Path({str(berkas)!r})\n")
+    return AppTest.from_string(skrip)
+
+
+def test_pindah_witness_antar_kunjungan(tmp_path):
+    """Panel 'Pindahkan witness' memindahkan witness dari Asesmen Awal/Ulang ke Survailen 2."""
+    if CONTOH is None:
+        return
+    at = _app_dengan_kamus(tmp_path).run(timeout=90)
+    assert not at.exception, at.exception
+
+    def per_kunjungan():
+        nilai = {m.label: m.value for m in at.metric if m.label in ("Asesmen Awal/Ulang", "Survailen 1", "Survailen 2")}
+        return [int(nilai["Asesmen Awal/Ulang"]), int(nilai["Survailen 1"]), int(nilai["Survailen 2"])]
+
+    sebelum = per_kunjungan()
+    pilih = at.multiselect(key="pindah_pilih_0")
+    awal = [o for o in pilih.options if o.startswith("Asesmen Awal/Ulang")]
+    assert awal, pilih.options
+    pilih.set_value([awal[0]])
+    at.selectbox(key="pindah_tujuan").set_value("Survailen 2")
+    at.run(timeout=90)  # memilih witness memicu rerun sehingga tombol Pindahkan aktif
+    at.button(key="pindah_tombol").click()
+    at.run(timeout=90)
+    assert not at.exception, at.exception
+    sesudah = per_kunjungan()
+    assert sesudah[0] == sebelum[0] - 1 and sesudah[2] == sebelum[2] + 1 and sum(sesudah) == sum(sebelum)
+    assert any("dipindahkan ke Survailen 2" in s.value for s in at.success)
+    assert at.session_state["rencana_koreksi"]  # tersimpan sebagai koreksi pengguna

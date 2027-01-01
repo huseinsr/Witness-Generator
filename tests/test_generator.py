@@ -169,3 +169,44 @@ def test_teks_panjang_dibungkus():
     r = next(iter(isi.values()))[0]
     assert all(ws.cell(r, c).alignment.wrap_text for c in range(3, 8))
     assert ws.row_dimensions[r].height > 50.5  # teks panjang -> baris lebih tinggi
+
+
+def test_paket_tidak_memuat_tautan_eksternal_dan_nama_sisa():
+    """Penyebab file tidak bisa dibuka di Excel: tautan eksternal sisa template dan definedNames bermasalah."""
+    from core.generator import periksa_paket
+    data = buat_form_witness(template_bytes(), [baris(KUNJUNGAN[0]), baris(KUNJUNGAN[1])], "Desember 2026")
+    assert periksa_paket(data) == []
+    import zipfile
+    z = zipfile.ZipFile(io.BytesIO(data))
+    assert not [n for n in z.namelist() if "externalLink" in n]
+    wbx = z.read("xl/workbook.xml").decode("utf-8")
+    assert "externalReference" not in wbx and "definedName" not in wbx and "#REF!" not in wbx
+
+
+def test_kotak_teks_petunjuk_template_dipertahankan_dan_ikut_bergeser():
+    import re
+    import zipfile
+    from core.generator import periksa_paket
+
+    def baris_kotak(data):
+        z = zipfile.ZipFile(io.BytesIO(data))
+        nama = [n for n in z.namelist() if n.startswith("xl/drawings/") and n.endswith(".xml")]
+        assert len(nama) == 1
+        xml = z.read(nama[0]).decode("utf-8")
+        assert "Petunjuk pengisian witness Plan" in xml and "<xdr:sp" in xml
+        return int(re.search(r"<xdr:from>.*?<xdr:row>(\d+)</xdr:row>", xml, re.S).group(1))
+
+    sedikit = buat_form_witness(template_bytes(), [baris(KUNJUNGAN[0])], "X")
+    banyak = buat_form_witness(template_bytes(), [baris(KUNJUNGAN[i % 3]) for i in range(30)], "X")
+    assert periksa_paket(sedikit) == [] and periksa_paket(banyak) == []
+    # kotak teks berada di bawah blok Kesimpulan; makin banyak baris data, makin ke bawah posisinya
+    assert baris_kotak(banyak) - baris_kotak(sedikit) == 29 and baris_kotak(sedikit) >= 13
+    ws = muat(banyak)
+    kes = next(r for r in range(1, ws.max_row + 1) if ws.cell(r, 1).value == "Kesimpulan")
+    assert baris_kotak(banyak) + 1 > kes  # tetap di bawah judul Kesimpulan
+
+
+def test_periksa_paket_menangkap_masalah():
+    from core.generator import periksa_paket
+    assert periksa_paket(b"bukan zip")  # arsip rusak
+    assert periksa_paket(template_bytes())  # template asli memuat tautan eksternal sehingga ditandai
